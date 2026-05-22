@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .ink { fill: #111827; font-family: "Segoe UI", Arial, sans-serif; }
+      .muted { fill: #475569; font-family: "Segoe UI", Arial, sans-serif; }
+      .ring { fill: none; stroke: #cbd5e1; stroke-width: 2; }
+      .guide { stroke: #e5e7eb; stroke-width: 1.5; }
+      .sensor { fill: #dbeafe; stroke: #2563eb; stroke-width: 2; }
+      .s1 { fill: #2563eb; stroke: #ffffff; stroke-width: 3; }
+      .s2 { fill: #dc2626; stroke: #ffffff; stroke-width: 3; }
+      .s3 { fill: #facc15; stroke: #ffffff; stroke-width: 3; }
+      .s4 { fill: #16a34a; stroke: #ffffff; stroke-width: 3; }
+      .motor { fill: #fecaca; stroke: #dc2626; stroke-width: 2; rx: 7; }
+      .map { stroke: #64748b; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .mapAlt { stroke: #64748b; stroke-width: 2; fill: none; stroke-dasharray: 6 5; marker-end: url(#arrow); }
+      .small { font-size: 13px; }
+      .label { font-size: 15px; font-weight: 700; }
+      .title { font-size: 24px; font-weight: 800; }
+      .subtitle { font-size: 13px; }
+      .tableHead { font-size: 15px; font-weight: 800; }
+      .tableText { font-size: 15px; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#64748b" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="960" height="620"/>
+  <text class="ink title" x="40" y="42">2D GUI Sensor and Motor Layout</text>
+  <text class="muted subtitle" x="40" y="66">Current 415python_location_gui.py layout: 0 degrees is right, 90 degrees is down, 180 degrees is left, 270 degrees is up.</text>
+
+  <circle class="ring" cx="370" cy="330" r="72"/>
+  <circle class="ring" cx="370" cy="330" r="140"/>
+  <circle class="ring" cx="370" cy="330" r="210"/>
+  <text class="ink label" x="370" y="336" text-anchor="middle">HAT</text>
+
+  <line class="guide" x1="370" y1="330" x2="580" y2="330"/>
+  <line class="guide" x1="370" y1="330" x2="370" y2="540"/>
+  <line class="guide" x1="370" y1="330" x2="160" y2="330"/>
+  <line class="guide" x1="370" y1="330" x2="370" y2="120"/>
+
+  <text class="muted small" x="590" y="334">0 deg</text>
+  <text class="muted small" x="380" y="558">90 deg</text>
+  <text class="muted small" x="104" y="334">180 deg</text>
+  <text class="muted small" x="380" y="112">270 deg</text>
+
+  <!-- Sensors -->
+  <circle class="s1" cx="221.5" cy="478.5" r="18"/>
+  <circle class="s2" cx="518.5" cy="478.5" r="18"/>
+  <circle class="s3" cx="370" cy="540" r="18"/>
+  <circle class="s4" cx="160" cy="330" r="18"/>
+  <circle class="sensor" cx="370" cy="120" r="25"/>
+  <text class="ink label" x="370" y="125" text-anchor="middle">S5</text>
+  <circle class="sensor" cx="580" cy="330" r="25"/>
+  <text class="ink label" x="580" y="335" text-anchor="middle">S6</text>
+
+  <!-- Motors -->
+  <rect class="motor" x="338" y="143" width="64" height="34"/>
+  <text class="ink label" x="370" y="165" text-anchor="middle">M1</text>
+  <rect class="motor" x="478" y="313" width="64" height="34"/>
+  <text class="ink label" x="510" y="335" text-anchor="middle">M2</text>
+  <rect class="motor" x="198" y="313" width="64" height="34"/>
+  <text class="ink label" x="230" y="335" text-anchor="middle">M3</text>
+  <rect class="motor" x="239" y="199" width="64" height="34"/>
+  <text class="ink label" x="271" y="221" text-anchor="middle">M4</text>
+  <rect class="motor" x="437" y="427" width="64" height="34"/>
+  <text class="ink label" x="469" y="449" text-anchor="middle">M5</text>
+  <rect class="motor" x="437" y="199" width="64" height="34"/>
+  <text class="ink label" x="469" y="221" text-anchor="middle">M6</text>
+  <rect class="motor" x="338" y="483" width="64" height="34"/>
+  <text class="ink label" x="370" y="505" text-anchor="middle">M7</text>
+  <rect class="motor" x="239" y="427" width="64" height="34"/>
+  <text class="ink label" x="271" y="449" text-anchor="middle">M8</text>
+
+  <!-- Mapping hints -->
+  <path class="map" d="M370 143 C370 138, 370 132, 370 120"/>
+  <path class="map" d="M542 330 C555 330, 565 330, 580 330"/>
+  <path class="map" d="M198 330 C184 330, 174 330, 160 330"/>
+  <path class="mapAlt" d="M271 199 C238 195, 196 245, 160 305"/>
+  <path class="mapAlt" d="M303 216 C335 192, 356 151, 370 120"/>
+  <path class="map" d="M469 461 C483 469, 499 475, 518.5 478.5"/>
+  <path class="mapAlt" d="M469 199 C443 177, 397 143, 370 120"/>
+  <path class="mapAlt" d="M501 216 C536 235, 563 278, 580 330"/>
+  <path class="map" d="M370 517 C370 525, 370 533, 370 540"/>
+  <path class="map" d="M271 461 C256 469, 240 475, 221.5 478.5"/>
+
+  <!-- Table -->
+  <rect x="690" y="110" width="225" height="370" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text class="ink tableHead" x="715" y="145">Motor</text>
+  <text class="ink tableHead" x="790" y="145">Screen Spot</text>
+  <text class="ink tableHead" x="875" y="145" text-anchor="middle">Mapped</text>
+
+  <text class="ink tableText" x="715" y="180">M1</text>
+  <text class="muted tableText" x="790" y="180">top</text>
+  <text class="ink tableText" x="875" y="180" text-anchor="middle">S5</text>
+  <text class="ink tableText" x="715" y="215">M2</text>
+  <text class="muted tableText" x="790" y="215">right</text>
+  <text class="ink tableText" x="875" y="215" text-anchor="middle">S6</text>
+  <text class="ink tableText" x="715" y="250">M3</text>
+  <text class="muted tableText" x="790" y="250">left</text>
+  <circle class="s4" cx="875" cy="245" r="10"/>
+  <text class="ink tableText" x="715" y="285">M4</text>
+  <text class="muted tableText" x="790" y="285">upper-left</text>
+  <text class="ink tableText" x="875" y="285" text-anchor="middle">S4/S5</text>
+  <text class="ink tableText" x="715" y="320">M5</text>
+  <text class="muted tableText" x="790" y="320">lower-right</text>
+  <circle class="s2" cx="875" cy="315" r="10"/>
+  <text class="ink tableText" x="715" y="355">M6</text>
+  <text class="muted tableText" x="790" y="355">upper-right</text>
+  <text class="ink tableText" x="875" y="355" text-anchor="middle">S5/S6</text>
+  <text class="ink tableText" x="715" y="390">M7</text>
+  <text class="muted tableText" x="790" y="390">bottom</text>
+  <circle class="s3" cx="875" cy="385" r="10"/>
+  <text class="ink tableText" x="715" y="425">M8</text>
+  <text class="muted tableText" x="790" y="425">lower-left</text>
+  <circle class="s1" cx="875" cy="420" r="10"/>
+
+  <text class="muted subtitle" x="690" y="520">Sensor colors: blue, red, yellow, green.</text>
+  <text class="muted subtitle" x="690" y="542">Red boxes are motor locations.</text>
+  <text class="muted subtitle" x="690" y="564">Dashed arrows mean the motor uses two sensor regions.</text>
+</svg>

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+
+gui_logs/
+generated_flowcharts/
+
+.DS_Store
+Thumbs.db

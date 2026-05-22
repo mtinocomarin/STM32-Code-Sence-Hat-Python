@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <defs>
+    <style>
+      .bg{fill:#101010}.grid{stroke:#262626;stroke-width:1}.grid2{stroke:#333;stroke-width:1}.axis{stroke:#555;stroke-width:1;stroke-dasharray:5 4}
+      .txt{fill:#fff;font-family:"Segoe UI",Arial,sans-serif}.title{font-size:24px;font-weight:700}.label{font-size:22px}.small{font-size:16px}
+      .hat{fill:none;stroke:#eee;stroke-width:2}.map{stroke:#90cdf4;stroke-width:2;fill:none;marker-end:url(#arrow)}
+      .s1{fill:#2563eb;stroke:#fff;stroke-width:3}.s2{fill:#dc2626;stroke:#fff;stroke-width:3}.s3{fill:#facc15;stroke:#fff;stroke-width:3}.s4{fill:#16a34a;stroke:#fff;stroke-width:3}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 Z" fill="#90cdf4"/></marker>
+  </defs>
+  <rect class="bg" width="900" height="620"/>
+  <g>
+    <path class="grid" d="M0 20H900M0 40H900M0 60H900M0 80H900M0 100H900M0 120H900M0 140H900M0 160H900M0 180H900M0 200H900M0 220H900M0 240H900M0 260H900M0 280H900M0 300H900M0 320H900M0 340H900M0 360H900M0 380H900M0 400H900M0 420H900M0 440H900M0 460H900M0 480H900M0 500H900M0 520H900M0 540H900M0 560H900M0 580H900M0 600H900"/>
+    <path class="grid" d="M20 0V620M40 0V620M60 0V620M80 0V620M100 0V620M120 0V620M140 0V620M160 0V620M180 0V620M200 0V620M220 0V620M240 0V620M260 0V620M280 0V620M300 0V620M320 0V620M340 0V620M360 0V620M380 0V620M400 0V620M420 0V620M440 0V620M460 0V620M480 0V620M500 0V620M520 0V620M540 0V620M560 0V620M580 0V620M600 0V620M620 0V620M640 0V620M660 0V620M680 0V620M700 0V620M720 0V620M740 0V620M760 0V620M780 0V620M800 0V620M820 0V620M840 0V620M860 0V620M880 0V620"/>
+  </g>
+  <line class="axis" x1="320" y1="0" x2="320" y2="620"/>
+  <circle class="hat" cx="445" cy="292" r="96"/>
+  <text class="txt label" x="445" y="299" text-anchor="middle">HAT</text>
+  <text class="txt label" x="442" y="74" text-anchor="middle">Back</text>
+  <text class="txt label" x="442" y="550" text-anchor="middle">Front</text>
+  <text class="txt label" x="92" y="285" text-anchor="middle">LEFT</text>
+  <text class="txt label" x="806" y="303" text-anchor="middle">RIGHT</text>
+
+  <text class="txt label" x="442" y="109" text-anchor="middle">S6</text>
+  <text class="txt label" x="442" y="145" text-anchor="middle">M7</text>
+  <text class="txt label" x="338" y="180" text-anchor="middle">M6</text>
+  <text class="txt label" x="593" y="197" text-anchor="middle">M8</text>
+
+  <text class="txt label" x="197" y="285" text-anchor="middle">S5</text>
+  <text class="txt label" x="251" y="285" text-anchor="middle">M5</text>
+  <text class="txt label" x="617" y="285" text-anchor="middle">M1</text>
+  <circle class="s1" cx="670" cy="278" r="18"/>
+
+  <text class="txt label" x="295" y="372" text-anchor="middle">M4</text>
+  <text class="txt label" x="562" y="407" text-anchor="middle">M2</text>
+  <circle class="s4" cx="249" cy="434" r="18"/>
+  <text class="txt label" x="445" y="442" text-anchor="middle">M3</text>
+  <circle class="s2" cx="652" cy="435" r="18"/>
+  <circle class="s3" cx="442" cy="485" r="18"/>
+
+  <text class="txt small" x="30" y="36">Current desired physical diagram</text>
+  <text class="txt small" x="30" y="58">Use this as the cover-one-sensor test reference.</text>
+  <text class="txt small" x="30" y="590">Confirmed STM32 stream order for GUI S1..S6: raw 1, raw 5, raw 4, raw 6, raw 3, raw 2.</text>
+</svg>
